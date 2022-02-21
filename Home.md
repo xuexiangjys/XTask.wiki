@@ -14,7 +14,7 @@
 * [进阶使用](./进阶使用)
 * [常见问题](./常见问题)
 
-## 配套设施
+## 其他优秀的框架
 
 * [XUI 一个简洁而又优雅的Android原生UI框架](https://github.com/xuexiangjys/XUI)
 * [XUpdate 一个轻量级、高可用性的Android版本更新框架](https://github.com/xuexiangjys/XUpdate)
